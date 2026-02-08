@@ -15,7 +15,8 @@ My focus areas include **Infrastructure as Code, containerization, Kubernetes, C
 - 🔄 **CI/CD:** GitHub Actions, Jenkins  
 - 🐧 **OS & Tools:** Linux, Git  
 - 🖧 **Networking:** Networking concepts & configuration  
-- 💻 **Languages & Scripting:** Python, Bash  
+- 💻 **Languages & Scripting:** Python, Bash
+- 📊 **Monitoring:** Grafana, Prometheus  
 
 ---
 
