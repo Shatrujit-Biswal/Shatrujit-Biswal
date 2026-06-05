@@ -1,62 +1,47 @@
 # 👋 Hi, I'm Shatrujit Biswal ☁️💻
 
-🚀 **DevOps Engineer** | ☁️ **Cloud Infrastructure** | 🤖 **Automation Enthusiast**
+**DevOps Engineer | Cloud Infrastructure | Automation**
 
-I’m passionate about building **scalable, automated, and production-ready cloud systems**.  
-My focus areas include **Infrastructure as Code, containerization, Kubernetes, CI/CD, and cloud-native architectures**.
+DevOps Engineer focused on building scalable cloud infrastructure, automating deployments, and implementing reliable Infrastructure as Code and CI/CD workflows.
 
----
+Working across AWS, Terraform, Docker, Kubernetes, monitoring, and cloud-native systems.
 
 ## 🧠 What I Work With
 
-- ☁️ **Cloud:** AWS  
-- ⚙️ **Infrastructure as Code:** Terraform, Ansible  
-- 🐳 **Containers & Orchestration:** Docker, Kubernetes  
-- 🔄 **CI/CD:** GitHub Actions, Jenkins  
-- 🐧 **OS & Tools:** Linux, Git  
-- 🖧 **Networking:** Networking concepts & configuration  
-- 💻 **Languages & Scripting:** Python, Bash
-- 📊 **Monitoring:** Grafana, Prometheus  
-
----
+* ☁️ **Cloud:** AWS
+* ⚙️ **Infrastructure as Code:** Terraform, Ansible
+* 🐳 **Containers & Orchestration:** Docker, Kubernetes
+* 🔄 **CI/CD:** GitHub Actions, Jenkins
+* 📊 **Monitoring & Observability:** Grafana, Prometheus
+* 🐧 **OS & Tools:** Linux, Git
+* 🌐 **Networking:** TCP/IP, DNS, Load Balancing, Reverse Proxy
+* 💻 **Languages & Scripting:** Python, Bash
 
 ## 📂 Featured Projects
 
-🔹 **[docker-multi-container-app](https://github.com/Shatrujit-Biswal/docker-multi-container-app)** 🐳  
-Real-world multi-container application using Docker Compose.
+### 🐳 [docker-multi-container-app](https://github.com/Shatrujit-Biswal/docker-multi-container-app)
 
-Nginx reverse proxy routing traffic to a Flask API with Redis as an in-memory cache.
+Built a multi-container application using Docker Compose with service communication through Nginx reverse proxy and Redis caching.
 
----
+### 🛠️ [terraform-aws-infra](https://github.com/Shatrujit-Biswal/terraform-aws-infra)
 
-🔹 **[terraform-aws-infra](https://github.com/Shatrujit-Biswal/terraform-aws-infra)** 🛠️  
-Automates provisioning and configuration of AWS infrastructure using Terraform.
+Provisioned reusable AWS infrastructure using Terraform following Infrastructure as Code practices for repeatable and version-controlled deployments.
 
-Infrastructure as Code (IaC) for repeatable, secure, and version-controlled environments.
+### 🤖 [ansible-infra-automation](https://github.com/Shatrujit-Biswal/ansible-infra-automation)
 
----
+Automated deployment of a multi-tier infrastructure using Ansible roles to improve consistency and reduce manual configuration effort.
 
-🔹 **[ansible-infra-automation](https://github.com/Shatrujit-Biswal/ansible-infra-automation)** 🤖  
-Automates setup of a 3-tier architecture using Ansible roles.
+### ☁️ [cloud-resume-challenge-aws](https://github.com/Shatrujit-Biswal/cloud-resume-challenge-aws)
 
-Simplifies multi-server deployments and enforces configuration consistency.
-
----
-
-🔹 **[cloud-resume-challenge-aws](https://github.com/Shatrujit-Biswal/cloud-resume-challenge-aws)** ☁️  
-Production-grade serverless resume website on AWS.
-
-Built with Terraform, Lambda, API Gateway, DynamoDB, CloudFront, and GitHub Actions.
-
----
+Built a production-oriented serverless application using Terraform, Lambda, API Gateway, DynamoDB, CloudFront, and automated deployment pipelines.
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shatrujit-biswal/)
-[![X](https://img.shields.io/badge/X-black?logo=x&logoColor=white)](https://x.com/ShatrujitBiswal)
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)](https://github.com/Shatrujit-Biswal)
-[![Website](https://img.shields.io/badge/Website-darkgreen?logo=google-chrome&logoColor=white)](https://shatrujitbiswal.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/shatrujit-biswal/)
+[![X](https://img.shields.io/badge/X-black?logo=x\&logoColor=white)](https://x.com/ShatrujitBiswal)
+[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github\&logoColor=white)](https://github.com/Shatrujit-Biswal)
+[![Website](https://img.shields.io/badge/Website-darkgreen?logo=google-chrome\&logoColor=white)](https://shatrujitbiswal.com)
 
 ---
 
-⭐️ *Automate everything. Version everything. Document everything.*
+⭐ *Automate everything. Version everything. Document everything.*
